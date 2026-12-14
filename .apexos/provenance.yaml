@@ -11,15 +11,15 @@ schema_version: 1
 repo: addon-base
 upstream:
   url: https://github.com/hassio-addons/addon-base
-  ref: v21.0.11
-  sha: a7a1cfdd85e9466aefd21cd4fb7f6cc7679f7f1f
+  ref: v21.1.1
+  sha: 3226f2f4b681e0f81d21a46a7176c1ddc01d254c
 apexos:
   version: 0.1.17-dev
   channel: dev
-packaged: '2026-11-15'
+packaged: '2026-12-14'
 build_pipeline:
   org: apexinfosysindia
-  commit: 3e3162e4c5b62b9a70c8e978ced37cbf0add09f4
+  commit: d13cda213fbed42f1c0b439b742110a3dc43d234
 engine: python
 src_subdir: .
 patches:
