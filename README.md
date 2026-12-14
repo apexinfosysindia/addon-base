@@ -1,4 +1,4 @@
-# ApexOS Add-on: Base Images
+# ApexOS App: Base Images
 
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
@@ -12,12 +12,12 @@
 
 [![Support Frenck on Patreon][patreon-shield]][patreon]
 
-Docker base images used by ApexOS Add-ons.
+Docker base images used by ApexOS Apps.
 
 ## About
 
 These are the base images used by apps created by the
-ApexOS Add-ons.
+ApexOS Apps.
 
 While ApexOS provides base images, the images provided by this
 repository contain some extras:
@@ -49,7 +49,7 @@ Got questions?
 
 You have several options to get them answered:
 
-- The [ApexOS Add-ons Discord chat server][discord] for app
+- The [ApexOS Apps Discord chat server][discord] for app
   support and feature requests.
 - The [ApexOS Discord Chat Server][discord-ha] for general ApexOS
   discussions and questions.

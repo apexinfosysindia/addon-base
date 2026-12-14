@@ -26,7 +26,7 @@ SHELL ["/bin/ash", "-o", "pipefail", "-c"]
 
 # Install base system
 ARG BUILD_ARCH=amd64
-ARG BASHIO_VERSION="v0.19.0"
+ARG BASHIO_VERSION="v0.20.0"
 ARG S6_OVERLAY_VERSION="3.2.3.2"
 ARG TEMPIO_VERSION="2026.07.0"
 RUN \
@@ -37,8 +37,8 @@ RUN \
         xz=5.8.4-r0 \
     \
     && apk add --no-cache \
-        libcrypto3=3.5.9-r0 \
-        libssl3=3.5.9-r0 \
+        libcrypto3=3.5.9-r2 \
+        libssl3=3.5.9-r2 \
         musl-utils=1.2.6-r3 \
         musl=1.2.6-r3 \
     \
@@ -99,7 +99,7 @@ ARG BUILD_REPOSITORY
 # Labels
 LABEL \
     io.apexos.name="App base for ${BUILD_ARCH}" \
-    io.apexos.description="ApexOS Add-on: ${BUILD_ARCH} base image" \
+    io.apexos.description="ApexOS App: ${BUILD_ARCH} base image" \
     io.apexos.arch="${BUILD_ARCH}" \
     io.apexos.type="base" \
     io.apexos.version=${BUILD_VERSION} \
@@ -108,8 +108,8 @@ LABEL \
     io.apexos.base.image="apexinfosysindia/addon-base" \
     maintainer="ApexInfosys India" \
     org.opencontainers.image.title="App base for ${BUILD_ARCH}" \
-    org.opencontainers.image.description="ApexOS Add-on: ${BUILD_ARCH} Base image" \
-    org.opencontainers.image.vendor="ApexOS Add-ons" \
+    org.opencontainers.image.description="ApexOS App: ${BUILD_ARCH} Base image" \
+    org.opencontainers.image.vendor="ApexOS Apps" \
     org.opencontainers.image.authors="ApexInfosys India" \
     org.opencontainers.image.licenses="MIT" \
     org.opencontainers.image.url="https://frenck.dev/apexos-apps" \
