@@ -36,7 +36,7 @@ RUN \
         tar \
         xz \
     \
-    && apk add --no-cache \
+    && apk add --no-cache --upgrade \
         libcrypto3 \
         libssl3 \
         musl-utils \
