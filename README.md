@@ -1,10 +1,10 @@
-# ApexOS App: Base Images
+# Lareton App: Base Images
 
-Docker base images for ApexOS apps.
+Docker base images for Lareton apps.
 
 ## About
 
-These are the base images used by ApexOS apps. They contain:
+These are the base images used by Lareton apps. They contain:
 
 - [s6-overlay][s6] as a process supervisor.
 - `jq` & `curl`, since every app uses them.
@@ -26,7 +26,7 @@ configuration.
 
 ## Provenance
 
-This repository is pipeline output of the ApexOS build pipeline
+This repository is pipeline output of the Lareton build pipeline
 (`apexinfosysindia/build-pipeline`): a transformed, debranded fork of an
 upstream app base-image tree. Upstream ref, SHA and packaging details
 are recorded in `.apexos/provenance.yaml` — never hand-edit pipeline-owned

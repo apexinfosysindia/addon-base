@@ -99,20 +99,20 @@ ARG BUILD_REPOSITORY
 # Labels
 LABEL \
     io.apexos.name="App base for ${BUILD_ARCH}" \
-    io.apexos.description="ApexOS App: ${BUILD_ARCH} base image" \
+    io.apexos.description="Lareton App: ${BUILD_ARCH} base image" \
     io.apexos.arch="${BUILD_ARCH}" \
     io.apexos.type="base" \
     io.apexos.version=${BUILD_VERSION} \
     io.apexos.base.version=${BUILD_VERSION} \
     io.apexos.base.name="alpine" \
     io.apexos.base.image="apexinfosysindia/addon-base" \
-    maintainer="ApexInfosys India" \
+    maintainer="Lareton Technologies" \
     org.opencontainers.image.title="App base for ${BUILD_ARCH}" \
-    org.opencontainers.image.description="ApexOS App: ${BUILD_ARCH} Base image" \
-    org.opencontainers.image.vendor="ApexOS" \
-    org.opencontainers.image.authors="ApexInfosys India" \
+    org.opencontainers.image.description="Lareton App: ${BUILD_ARCH} Base image" \
+    org.opencontainers.image.vendor="Lareton" \
+    org.opencontainers.image.authors="Lareton Technologies" \
     org.opencontainers.image.licenses="MIT" \
-    org.opencontainers.image.url="https://apexinfosys.in" \
+    org.opencontainers.image.url="https://lareton.com" \
     org.opencontainers.image.source="https://github.com/${BUILD_REPOSITORY}" \
     org.opencontainers.image.documentation="https://github.com/${BUILD_REPOSITORY}/blob/main/README.md" \
     org.opencontainers.image.created=${BUILD_DATE} \
