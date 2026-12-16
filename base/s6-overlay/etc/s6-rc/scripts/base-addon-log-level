@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# ApexOS App: Base Images
+# Lareton App: Base Images
 # Sets the log level correctly
 # ==============================================================================
 declare log_level

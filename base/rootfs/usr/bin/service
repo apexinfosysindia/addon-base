@@ -1,6 +1,6 @@
 #!/bin/bash
 # ==============================================================================
-# ApexOS App: Base Images
+# Lareton App: Base Images
 # This script patches all service commands into the appropriate s6- commands
 # ==============================================================================
 

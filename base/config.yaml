@@ -2,7 +2,7 @@
 name: Base Image
 version: dev
 slug: base
-description: Docker base images used by ApexOS apps.
+description: Docker base images used by Lareton apps.
 url: https://github.com/apexinfosysindia/addon-base
 arch:
   - aarch64
